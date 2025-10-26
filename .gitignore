@@ -1,0 +1,15 @@
+# Elixir / Phoenix
+/_build
+/deps
+*.ez
+erl_crash.dump
+*.beam
+
+# Node.js assets
+/assets/node_modules
+npm-debug.log
+yarn-error.log
+
+# Misc
+.DS_Store
+.env
